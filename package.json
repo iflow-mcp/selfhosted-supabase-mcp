@@ -1,8 +1,11 @@
 {
-  "name": "self-hosted-supabase-mcp",
+  "name": "@iflow-mcp/selfhosted-supabase-mcp",
   "version": "1.0.0",
   "description": "",
   "main": "dist/index.js",
+  "bin": {
+    "selfhosted-supabase-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsup src/index.ts --format esm --clean",
     "start": "node dist/index.js",
